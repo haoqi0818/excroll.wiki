@@ -2,7 +2,7 @@ Welcome to the excroll wiki!
 
 [Example](http://qzs.qzone.qq.com/qzone/qzact/common.m/excroll/index.html)
 
-`
+```
 Excroll.init({  
     wrap: 'body',  
     item: 'section',  
@@ -13,7 +13,7 @@ Excroll.init({
         console.info('after', from, to)  
     }  
 });  
-`
+```
 
 可选参数：  
             wrap: '.excroll', // 容器元素  
